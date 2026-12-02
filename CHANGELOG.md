@@ -2,7 +2,7 @@
 
 All notable changes to `pipe/config`.
 
-## Unreleased (planned 0.2.0)
+## v0.2.0 — 2026-12-02
 
 ### Breaking
 - Dot paths are nested to any depth: `set('a.b.c', v)` stores `['a' => ['b' => ['c' => v]]]` (it used to store the key `'b.c'` under `a`), and `get('app.db.host')` reads nested arrays.
